@@ -6,7 +6,7 @@
 
 <br><br>
 
-<a href="https://x3alone.github.io/cxceed/"><img src="res/cxceed.svg" width="720" alt="cxceed, my room on the internet. Art, music and code. Click to come in." /></a>
+<a href="https://x3alone.github.io/cxceed/"><img src="res/cxceed.svg" width="720" alt="cxceed, my creative space on the internet. Art, music and code. Click to come in." /></a>
 
 <samp><a href="https://x3alone.github.io/cxceed/">x3alone.github.io/cxceed</a></samp>
 
