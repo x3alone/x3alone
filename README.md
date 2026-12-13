@@ -1,160 +1,51 @@
 <div align="center">
 <h1 align="center">o></h1>
-<h4 align="center"> cs2 player, vs code enjoyer, music & art creator<br>                            
-</div>
+<h4 align="center">cs2 player, vs code enjoyer, music & art creator</h4>
 
-<div align="center">
-  <a href="https://x3alone.github.io/x3alone/">
-  <img  src="https://github.com/x3alone/FridayNightLights/blob/main/px/gif/73e991010ec134fbd0ab475172bd13f6.gif" 
-       alt="snake" /></a>
-  <h4 align="center"> catching bugs<br>  
-</div>
+<a href="https://x3alone.github.io/cxceed/"><img src="https://github.com/x3alone/FridayNightLights/raw/main/px/gif/73e991010ec134fbd0ab475172bd13f6.gif" alt="a black and white eye looking around" /></a>
 
------
-<details>
-  <summary>☎️ contact me</summary>
-<div>
-  <samp>
-    <h2 align="center">you can reach me by:</h2>
-    <p align="center">
-      <br/>
-      <a href="https://www.linkedin.com/in/otman-chouari-227a26206/" target="blank"><img align="center"
-         src="https://img.shields.io/badge/linkedin-%231DA1F2.svg?style=for-the-badge&logo=linkedin&logoColor=white"
-         alt="x3alone" height="30"/></a>
-      <a href="mailto:oottmmaann3@gmail.com" target="blank"><img align="center"
-         src="https://img.shields.io/badge/gmail-EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white"
-         alt="x3alone" height="30"/></a>
-    </p>
-  <p align="center">
-      <a href="https://www.instagram.com/ot_man3/" target="blank"><img align="center"
-         src="https://img.shields.io/badge/instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"
-         alt="x3alone" height="30"/></a>
-      <a href="https://twitter.com/Otman_Chouari" target="blank"><img align="center"
-         src="https://img.shields.io/badge/twitter-1DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white"
-         alt="x3alone" height="30"/></a>
-      <br>
-    </p>
-  </samp>
-</div>
-</details>
-  
-<details> 
-  <summary>💻 GitHub Profile Stats</summary>
-  <div>
-  <samp>
-    <h2 align="center"> Github stats </h2>
-      <br/>
-    <details open>
-  <summary><h3>Languages</h3></summary>
-            <p align="center">
-        <a href="https://github.com/x3alone/">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=x3alone&langs_count=6&theme=gruvbox&layout=compact&hide_border=true"
-          alt="x3alone :: overall Top Langs " /></a>
-      </p>
-        <p align="center">
-          <a href="https://github.com/x3alone/">
-          <img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=x3alone&theme=gruvbox&layout=compact&hide_border=true"
-          alt="x3alone :: Top Langs by repo" />
-          <img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=x3alone&theme=gruvbox&layout=compact&hide_border=true"
-          alt="x3alone :: Top Langs by commit" />
-          </a>
-        </p>
-</details>
-    <details open>
-  <summary><h3>stasistic</h3></summary>
-        <p align="center">
-          <a href="https://github.com/x3alone/">
-          <img width="49.5%" src="https://github-readme-stats.vercel.app/api?username=x3alone&show_icons=true&theme=gruvbox&hide_border=true" />
-          <img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=x3alone&theme=gruvbox&hide_border=true" />
-          </a>
-       </p>
-     <br>
-     </samp>
-  </div>    
-</details>
-  
-<details>
-  <summary>🌏 global</summary>
-  <br/>
-  <details open>
-    <!--
-  <summary>👷‍♂️ create your own custom badge</summary>
-  <div>
-  <samp>
-    <h2 align="center">u can try using these website for creating your own custom badge</h2>
-    <p align="center">
-      <a href="https://forthebadge.com/generator/" target="blank">
-        <img src="https://forthebadge.com/images/mark.svg" img align="center" height="50"
-        alt="for the badge"/></a>        
-      <a href="https://badgen.net/" target="blank">
-        <img src="https://badgen.net/static/favicon.png" img align="center" height="50"
-        alt="badgen"/></a>
-      <a href="https://shields.io/" target="blank">
-        <img src="https://raw.githubusercontent.com/badges/shields/master/readme-logo.svg" img align="center" height="50"
-        alt="shields.io"/></a>
-    </p>
-    </samp>
-  </div>
-</details> 
-<details open>
-    +-->
-  <summary>😒 random stuff</summary>
-<div>
-<samp>
-<h2 align="center"> nothin' left </h2>
-</samp>
-</div>
+<br><br>
 
-```js
-/*
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⡶⠚⢦⡀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⣀⣀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡴⠻⠁⠀⠀⠈⣷⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⢀⣾⣿⢹⡏⠉⠙⠻⣶⣦⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⡿⠛⠀⠀⢰⠀⠐⣿⡀⠀⠀⠀⠀⠀⠀⠀
-⠀⣾⣿⣿⠸⣿⡉⠉⠀⠚⠳⣮⡳⢦⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣿⣿⡖⠀⠀⠀⠈⠀⠀⣿⡇⠀⠀⠀⠀⠀⠀⠀
-⠀⡿⣿⣿⠀⢸⡇⠰⠀⠀⠀⠈⡛⢿⣮⡳⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣀⠀⣀⣀⣀⠀⠀⣴⣿⣿⣿⠃⠀⠀⠀⠀⠀⠀⣿⡇⠀⠀⠀⠀⠀⠀⠀
-⠀⡇⣿⣿⠀⠘⣿⠀⠀⠀⠀⠀⠀⠨⣿⣿⣮⣻⣶⠦⢤⣄⣠⣤⠤⣶⣿⣿⣿⣏⠉⠉⠉⠉⠉⠀⠈⠹⢿⣿⣋⡼⠁⠀⠀⠀⠀⠀⠀⢠⣿⡇⠀⠀⠀⠀⠀⠀⠀
-⠀⣧⣿⣿⠀⠀⠉⠛⠳⣦⣤⡀⠀⠀⢹⣯⡻⠿⠿⢶⣶⣾⣷⣶⢾⣿⣿⣿⣫⠷⠖⠒⠀⠀⠀⠀⠀⠀⠀⠉⠙⠻⠶⠂⠀⠀⠇⠀⠀⣾⣿⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⢿⣿⣿⣧⡀⠀⠀⠀⠀⠈⢷⡄⠀⠀⠹⣿⢻⣿⣟⣿⢿⣿⣿⣿⡻⠋⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡄⠀⡀⠁⣿⠀⠀⠀⠀⠀⠀⠀⠀
-⠰⠾⣿⣿⢿⣷⣆⠀⠀⠀⠀⠸⡇⠀⠀⠀⠹⠟⠀⠉⠃⢠⣿⡿⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣷⣄⢹⣷⣿⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠽⣿⠀⠙⣿⣦⣀⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀⢸⠏⠀⢀⣤⣶⣿⣿⣿⣷⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢺⣿⣿⣿⣿⣿⠈⠃⠻⣆⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠈⣧⠀⠻⠿⢿⣷⣤⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⡞⠀⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⡆⠀⠀⠀⠀⠀⠀⠀⠀⠈⠿⣿⣿⡿⠿⠷⠆⠀⠹⣦⡀⠀⠀⠀⠀⠀
-⠀⠀⠀⠘⢻⡆⠀⠀⠀⠈⢿⡔⠀⠀⠀⠀⠀⠀⠀⠀⣸⣷⠆⠈⠉⠉⠉⠛⠛⠛⠛⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠰⣿⣿⣶⣄⠀⠀⠀
-⠀⠀⠀⠀⠀⢷⠀⠀⠀⠀⠀⢻⠀⠀⠀⠀⠀⣄⣤⣾⣿⣿⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢾⣿⣿⣾⣯⣽⠆⠀⠀⠀⠀⠀⠀⠀⠙⡿⢿⣿⣆⠀⠀
-⠀⠀⠀⠀⠀⠈⣗⢤⣤⣤⣤⠈⠁⠀⠀⠀⣸⣿⣿⣿⣿⣿⠓⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠳⣦⣼⡇⠀⠀⢠⣤⣀⣤⠤⣤⣤⠀⠈⢹⣿⡆⠀
-⠀⠀⠀⠀⠀⠀⢿⡀⣿⣿⣿⣦⣤⣶⣷⣾⣿⣿⣿⣿⣿⡟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢨⣭⡭⠤⢤⣦⣴⣿⣽⠿⠛⠛⠋⠉⠈⠙⠛⠿⣶⢤⡤⠂⢙⣇⠀
-⠀⠀⠀⠀⠀⠀⣈⣇⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠛⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⣭⣤⣤⣀⣠⣴⡶⠶⠀⠀⠀⠀⠀⢠⠄⢸⣿⡆
-⠀⠀⠀⠀⠀⠀⠉⢿⡉⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠁⠀⢠⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⠁⠀⠀⠀⠀⠀⠀⠀⠃⠀⣸⡿⡇
-⠀⠀⠀⠀⠀⠀⠀⠀⠹⡿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠀⢰⣿⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⢰⠟⢱⠇
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⣼⣯⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡄⠀⣶⠋⢠⡏⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢿⣿⣿⣿⣿⣿⣿⣿⣯⣽⣿⡟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣸⠇⢰⡏⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣯⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣼⠏⠀⡼⠁⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡏⢿⣿⣿⣿⣿⣿⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣾⠛⠀⣼⠇⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣷⡎⠛⢿⡿⠿⠟⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⠈⠀⢠⠏⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡼⣻⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡟⠀⠀⣾⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⠇⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⠁⠀⠀⣿⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⡟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠀⠀⠀⣿⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⡿⣠⠄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠀⠀⠀⣿⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⣸⣥⢠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠀⣧⠀⠘⡆⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⡿⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠋⠀⢻⡄⠀⣷⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⣼⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠈⣧⠀⢸⡇⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⡿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⣈⠀⣿⡇⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⣼⡧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢹⠀⢻⡇⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⣼⣇⠀⠀⠀
-⠀⠀⠀⠀⠀⢸⢿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⡄⣿⣿⠀⠀⠀
-⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠰⢺⠀⠀⠀
-⠀⠀⠀⠀⠀⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠀⠀⢸⡆⠀⠀
-⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⠀⠀⢾⡇⠀⠀
-⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡄⢸⡇⠀⠀
-⠀⠀⠀⠀⢠⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇⠀⠀
-⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⡇⠀⠀
-⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⠀⠀
-⠀⠀⠀⠀⠀⡟⠠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠤⠤⠀⠀⠀⠠⠤⠤⠤⠤⠀⠀⠀⠀⠀⠀⠀⠀⠀⠄⠀⠀⠀⠀⠀⠀⢀⠠⠀⠀⠀⣾⠀⠀
-⠀⠀⠀⠀⢀⡉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠀⠀
-*/
-```
-</details>
-<br/>
-</details> 
+<a href="https://x3alone.github.io/cxceed/"><img src="res/cxceed.svg" width="720" alt="cxceed, my room on the internet. Art, music and code. Click to come in." /></a>
 
-----
-cle
+<samp><a href="https://x3alone.github.io/cxceed/">x3alone.github.io/cxceed</a></samp>
+
+<br>
+
+<h3><samp>what I build with</samp></h3>
+
+<img src="res/stack.svg" width="720" alt="Languages in my public repos: Java, Go, JavaScript, TypeScript, CSS, C, HTML, Python, Shell and Rust. Also Spring Boot, Angular, React, Next.js, Node.js, Express, Django, Tailwind CSS, PostgreSQL, MySQL, SQLite, GraphQL, Docker, Linux, Git and WebSockets." />
+
+<br>
+
+<h3><samp>things I made</samp></h3>
+
+<a href="https://github.com/x3alone/01blog"><img src="res/card-01blog.svg" width="356" alt="01blog: a blogging platform with a social side. Java and Angular." /></a>
+<a href="https://github.com/x3alone/graphql"><img src="res/card-graphql.svg" width="356" alt="graphql: my school data drawn as charts. JavaScript and SVG." /></a>
+<a href="https://github.com/x3alone/lem-in"><img src="res/card-lem-in.svg" width="356" alt="lem-in: ants crossing a maze in the fewest turns. Go." /></a>
+<a href="https://github.com/x3alone/groupie-tracker"><img src="res/card-groupie-tracker.svg" width="356" alt="groupie-tracker: bands and members and where they played. Go." /></a>
+<a href="https://github.com/x3alone/chaikin"><img src="res/card-chaikin.svg" width="356" alt="chaikin: click some points and watch them turn smooth. Rust." /></a>
+<a href="https://github.com/x3alone/drawin"><img src="res/card-drawin.svg" width="356" alt="drawin: random shapes drawn pixel by pixel. Rust." /></a>
+
+<br><br>
+
+<h3><samp>signal</samp></h3>
+
+<img src="https://streak-stats.demolab.com/?user=x3alone&background=000000&border=3A3A3A&stroke=3A3A3A&ring=6FCF97&fire=6FCF97&currStreakNum=F2F2F2&sideNums=F2F2F2&currStreakLabel=6FCF97&sideLabels=F2F2F2&dates=9A9A9A&card_width=720&border_radius=6" width="720" alt="My total contributions and streaks on GitHub, live" />
+
+<img src="https://komarev.com/ghpvc/?username=x3alone&label=eyes+on+this+page&color=2f6b4a&style=flat-square" alt="How many times this page was seen" />
+
+<br>
+
+<h3><samp>say hi</samp></h3>
+
+<samp><a href="https://x3alone.github.io/cxceed/">room</a> · <a href="https://www.linkedin.com/in/otmane-chouari-227a26206/">linkedin</a> · <a href="https://x.com/Otman_Chouari">x</a> · <a href="https://www.instagram.com/ot_man3/">instagram</a> · <a href="mailto:oottmmaann3@gmail.com">email</a></samp>
+
+<br>
+
+<pre>
+ /\_/\
+( o.o )  catching bugs
+ > ^ <
+</pre>
+</div>
