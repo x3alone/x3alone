@@ -44,8 +44,8 @@
 <br>
 
 <pre>
- /\_/\
-( o.o )  catching bugs
- > ^ <
+ /\_/\                
+( o.o )  catching bugs
+ > ^ <                
 </pre>
 </div>
