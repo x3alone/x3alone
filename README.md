@@ -23,9 +23,9 @@
 <a href="https://github.com/x3alone/01blog"><img src="res/card-01blog.svg" width="356" alt="01blog: a blogging platform with a social side. Java and Angular." /></a>
 <a href="https://github.com/x3alone/graphql"><img src="res/card-graphql.svg" width="356" alt="graphql: my school data drawn as charts. JavaScript and SVG." /></a>
 <a href="https://github.com/x3alone/lem-in"><img src="res/card-lem-in.svg" width="356" alt="lem-in: ants crossing a maze in the fewest turns. Go." /></a>
-<a href="https://github.com/x3alone/groupie-tracker"><img src="res/card-groupie-tracker.svg" width="356" alt="groupie-tracker: bands and members and where they played. Go." /></a>
-<a href="https://github.com/x3alone/chaikin"><img src="res/card-chaikin.svg" width="356" alt="chaikin: click some points and watch them turn smooth. Rust." /></a>
-<a href="https://github.com/x3alone/drawin"><img src="res/card-drawin.svg" width="356" alt="drawin: random shapes drawn pixel by pixel. Rust." /></a>
+<a href="https://github.com/yahyaahs/social-network"><img src="res/card-social-network.svg" width="356" alt="social-network: posts, groups, events and live chat. Go and Next.js. Made with a team." /></a>
+<a href="https://github.com/Ahmedelmalki/forum"><img src="res/card-forum.svg" width="356" alt="forum: a web forum with posts, likes and filters. Go and SQLite. Made with a team." /></a>
+<a href="https://github.com/ABouziani/0-shell"><img src="res/card-0-shell.svg" width="356" alt="0-shell: a small Unix shell written from scratch. Rust. Made with a team." /></a>
 
 <br><br>
 
